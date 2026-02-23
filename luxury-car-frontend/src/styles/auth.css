@@ -1,0 +1,204 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full page background */
+.auth-page {
+  height: 100vh;
+  background: url('../assets/Car.jpg') no-repeat center center / cover;
+  position: relative;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Dark overlay */
+.auth-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+/* Main layout */
+.auth-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px;
+  gap: 60px;
+}
+
+/* Left text section */
+.auth-left {
+  max-width: 450px;
+  color: #ffffff;
+}
+
+.auth-left h1 {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.auth-left span {
+  color: #d4af37; /* Gold */
+}
+
+.auth-left p {
+  margin-top: 12px;
+  color: #cccccc;
+  line-height: 1.6;
+}
+
+/* Login / Signup card */
+.auth-card {
+  width: 380px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: rgba(15, 15, 15, 0.92);
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+  color: #ffffff;
+}
+
+/* Card title */
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+/* Input fields */
+.auth-card input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #333333;
+  background: #111111;
+  color: #ffffff;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.auth-card input::placeholder {
+  color: #888888;
+}
+
+/* Button */
+.auth-card button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 10px;
+  background: #d4af37;
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #000000;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  box-sizing: border-box;
+}
+
+.auth-card button:hover {
+  background: #c9a634;
+}
+
+/* Bottom link */
+.auth-link {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #bbbbbb;
+}
+
+.auth-link a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+
+/* Dropdown styling for signup preferences */
+.select-box {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #111;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.select-box option {
+  background: #111;
+  color: #fff;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .auth-content {
+    flex-direction: column;
+    padding: 30px 20px;
+    gap: 20px;
+    justify-content: flex-start;
+  }
+
+  .auth-left {
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .auth-card {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .auth-page {
+    overflow-y: auto;
+  }
+
+  .auth-content {
+    flex-direction: column;
+    padding: 15px;
+    min-height: 100vh;
+  }
+
+  .auth-left {
+    margin-bottom: 10px;
+  }
+
+  .auth-left h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+
+  .auth-left p {
+    font-size: 13px;
+  }
+
+  .auth-card {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px 15px;
+    max-height: 80vh;
+  }
+
+  .auth-card h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+}

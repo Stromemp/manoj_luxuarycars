@@ -1,0 +1,92 @@
+/* Admin Dashboard Styles */
+
+/* Custom scrollbar */
+.admin-page::-webkit-scrollbar {
+  width: 6px;
+}
+.admin-page::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+.admin-page::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+.admin-page::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Table row hover */
+.car-table-row:hover {
+  background: rgba(212, 175, 55, 0.08) !important;
+  transition: background 0.2s ease;
+}
+
+/* Form input focus glow */
+.admin-input:focus,
+.admin-select:focus {
+  outline: none;
+  border-color: #d4af37 !important;
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.15);
+}
+
+/* Button hover effects */
+.admin-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+}
+
+.admin-btn-danger:hover {
+  background: #e74c3c !important;
+  transform: translateY(-1px);
+}
+
+.admin-btn-edit:hover {
+  background: rgba(212, 175, 55, 0.2) !important;
+}
+
+/* Stat card hover */
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.admin-page {
+  animation: fadeIn 0.4s ease;
+}
+
+/* Modal backdrop animation */
+@keyframes fadeInBackdrop {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-backdrop {
+  animation: fadeInBackdrop 0.2s ease;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .admin-header {
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+  .form-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
